@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "domain-checker": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote@latest", "https://whois.bigear.uk/mcp"]
+    }
+  }
+}

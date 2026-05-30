@@ -1,0 +1,8 @@
+{
+  "name": "my-tools",
+  "description": "Personal tools and MCP connectors: WHOIS domain checker, Dokploy deployment management",
+  "version": "1.0.0",
+  "author": {
+    "name": "mrspiel1994"
+  }
+}
